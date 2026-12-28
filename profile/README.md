@@ -124,7 +124,7 @@ Every call returns what it consumed and against which price version, and long GP
 - **A prediction is not a measurement.** Where a decision depends on the value, measure it. Predictions come with an applicability-domain statement, and we would rather tell you that a structure sits outside the range than give you a confident number.
 - **It is not a validated GxP system.** For regulated use we talk through the evidence you will need. On what an audit trail for computed results actually has to carry, [we wrote this](https://covasyn.com/en/blog/audit-trail-ai-results-gxp-lab).
 - **The gateway does not store your tool inputs or outputs.** Gateway and account database are hosted in Germany. [Security and privacy](https://covasyn.com/en/trust).
-- **We do not train on your data.** Customer data is never used to train or improve our models without consent. If you want a model fitted to your own chemistry, your own endpoint or your own process, we build it and deliver it to you; what you send us never ends up in a model anyone else uses.
+- **We do not train on your data.** Customer data is never used to train or improve our models without consent. If you want a model fitted to your own chemistry, your own endpoint or your own process, we build it and deliver it to you; what you send us never ends up in a model anyone else uses. We are aware of what that costs us: our models learn nothing from your work, while a provider that trains on everything it sees improves a little with every call. We think it is the right trade, and we would rather say so plainly than leave it in the small print.
 
 ---
 
