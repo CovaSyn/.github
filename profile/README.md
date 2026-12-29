@@ -25,7 +25,7 @@ What the benchmark does **not** measure: interpretation of spectra, stability or
 
 ## What your agent can call
 
-259 tools in 18 families, counted in the live price list on 28 December 2026. Expect that number to move: tools are added when customers ask for them, and a tool is reworked or withdrawn when a measurement says it does not earn its place. Your key's catalogue is whatever `tools/list` returns for it.
+265 tools in 19 families, read from the live price list on 29 December 2026. Expect that number to move: tools are added when customers ask for them, and a tool is reworked or withdrawn when a measurement says it does not earn its place. Your key's catalogue is whatever `tools/list` returns for it.
 
 ### Analytics and structure elucidation
 NMR data analysis: assignment against a structure, 2D spectra, impurity profiling, qNMR purity with an internal standard. Mass spectrometry: LC-MS data analysis, formula and structure proposals for an unknown peak, fragment annotation, extractables and leachables screening. IR and UV/Vis: processing, annotation against a structure, dissolution. Chromatography: integration, system suitability, USP <621> adjustment checks, method transfer and an ICH Q2(R2) validation protocol.
