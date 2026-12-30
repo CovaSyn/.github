@@ -17,7 +17,7 @@ A general assistant writes well and calculates badly. It will give you a shelf l
 | Four test runs across three providers' working environments, May 2026 | 14 – 41 % correct | 76 – 92 % correct |
 | Re-measured December 2026, same 910 tasks, Claude Opus 5.6 | 88.6 % correct | 96.9 % correct |
 
-Read the second row before the first. Models have become far better at molecular graphs in seven months, and the gap a tool closes has narrowed accordingly. But on the same questions, exact calculation still removed **about two thirds of the errors that remained** (11.4 % → 3.1 % wrong). That is the honest shape of the case for tool calls in 2027: not that models cannot do chemistry, but that the last few percent are the ones that reach a report. Both December runs used the same model, the same reasoning effort and the same token budget, and neither produced a single unparsable answer. The only difference between them is whether the tools were reachable.
+Read the second row before the first. Models have become far better at molecular graphs in seven months, and the gap a tool closes has narrowed accordingly. But on the same questions, exact calculation still removed **about two thirds of the errors that remained** (11.4 % → 3.1 % wrong). That is the honest shape of the case for tool calls in 2027: not that models cannot do chemistry, but that the last few percent are the ones that reach a report. Both December runs used the same model, the same reasoning effort and the same token budget, and neither produced a single unparsable answer. One run had access to the tools and the other did not.
 
 What the benchmark does **not** measure: interpretation of spectra, stability or toxicology data. It covers structure questions on molecular graphs. Methodology, the full per-category table and the distribution of our remaining failures are on the [benchmark page](https://covasyn.com/en/benchmark); the dataset and the evaluation code belong to the benchmark's authors and are public ([dataset](https://huggingface.co/datasets/ml-jku/moleculariq-v0.0), [code](https://github.com/ml-jku/moleculariq)).
 
@@ -25,7 +25,7 @@ What the benchmark does **not** measure: interpretation of spectra, stability or
 
 ## What your agent can call
 
-260 tools in 19 families, read from the live price list on 29 December 2026. Expect that number to move: tools are added when customers ask for them, and a tool is reworked or withdrawn when a measurement says it does not earn its place. Your key's catalogue is whatever `tools/list` returns for it.
+**Catalogue snapshot · 30 December 2026** — 291 tools in 19 families. This count covers distinct scientific tools in the CovaSyn gateway catalogue. Interface variants count once. Use `tools/list` to see which tools your account can access.
 
 ### Analytics and structure elucidation
 NMR data analysis: assignment against a structure, 2D spectra, impurity profiling, qNMR purity with an internal standard. Mass spectrometry: LC-MS data analysis, formula and structure proposals for an unknown peak, fragment annotation, extractables and leachables screening. IR and UV/Vis: processing, annotation against a structure, dissolution. Chromatography: integration, system suitability, USP <621> adjustment checks, method transfer and an ICH Q2(R2) validation protocol.
@@ -119,12 +119,12 @@ Every call returns what it consumed and against which price version, and long GP
 
 ---
 
-## What it does not do
+## Scientific limits and data handling
 
 - **A prediction is not a measurement.** Where a decision depends on the value, measure it. Predictions come with an applicability-domain statement, and we would rather tell you that a structure sits outside the range than give you a confident number.
-- **It is not a validated GxP system.** For regulated use we talk through the evidence you will need. On what an audit trail for computed results actually has to carry, [we wrote this](https://covasyn.com/en/blog/audit-trail-ai-results-gxp-lab).
-- **The gateway does not store your tool inputs or outputs.** Gateway and account database are hosted in Germany. [Security and privacy](https://covasyn.com/en/trust).
-- **We do not train on your data.** Customer data is never used to train or improve our models without consent. If you want a model fitted to your own chemistry, your own endpoint or your own process, we build it and deliver it to you; what you send us never ends up in a model anyone else uses. We are aware of what that costs us: our models learn nothing from your work, while a provider that trains on everything it sees improves a little with every call. We think it is the right trade, and we would rather say so plainly than leave it in the small print.
+- **Regulated use requires separate validation.** Discuss your evidence requirements with us. [Read about documenting computed results](https://covasyn.com/en/blog/audit-trail-ai-results-gxp-lab).
+
+**How CovaSyn handles data.** Gateway and account database are hosted in Germany. When you call an MCP tool, CovaSyn processes the inputs you send. Some tools retain inputs or results so you can continue a session or retrieve a completed job. Retention depends on the tool and how you use it. For commissioned analyses, the [Trust page](https://covasyn.com/en/trust) describes storage in Germany and deletion on request under the applicable agreement. Check your service terms before submitting confidential data. Your AI provider may have separate terms.
 
 ---
 
